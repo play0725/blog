@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人博客 - 飞书多维表格驱动</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+    <!-- 头部 -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">我的博客</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#">首页</a></li>
+                    <li><a href="#">分类</a></li>
+                    <li><a href="#">标签</a></li>
+                    <li><a href="#">关于</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主内容区 -->
+    <main class="main">
+        <div class="container">
+            <!-- 文章列表 -->
+            <section class="posts-container">
+                <div id="posts-list" class="posts-list">
+                    <!-- 文章列表将通过JavaScript动态生成 -->
+                    <div class="loading">加载中...</div>
+                </div>
+            </section>
+
+            <!-- 侧边栏 -->
+            <aside class="sidebar">
+                <!-- 分类 -->
+                <div class="widget">
+                    <h3 class="widget-title">分类</h3>
+                    <ul id="categories-list" class="categories-list">
+                        <!-- 分类列表将通过JavaScript动态生成 -->
+                    </ul>
+                </div>
+
+                <!-- 标签云 -->
+                <div class="widget">
+                    <h3 class="widget-title">标签</h3>
+                    <div id="tags-cloud" class="tags-cloud">
+                        <!-- 标签云将通过JavaScript动态生成 -->
+                    </div>
+                </div>
+
+                <!-- 最新文章 -->
+                <div class="widget">
+                    <h3 class="widget-title">最新文章</h3>
+                    <ul id="latest-posts" class="latest-posts">
+                        <!-- 最新文章将通过JavaScript动态生成 -->
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 我的博客 - 飞书多维表格驱动</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript文件 -->
+    <script type="module" src="./js/api.js"></script>
+    <script type="module" src="./js/utils.js"></script>
+    <script type="module" src="./js/app.js"></script>
+</body>
+</html>
